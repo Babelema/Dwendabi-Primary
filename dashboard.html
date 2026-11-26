@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard | School Management</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/dashboard.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body data-page="dashboard" data-root=""><main id="content"><h1>Dashboard</h1>
+<section class="card" id="migrate-card" hidden><h2>Data found in this browser</h2><p class="muted">Records saved on this device by the old version can be uploaded to Firebase once.</p><button class="btn" id="migrate-btn" type="button">Upload to Firebase</button></section>
+<div class="stats">
+<div class="card stat"><span>Total Students</span><strong id="stat-students">0</strong></div>
+<div class="card stat"><span>Total Teachers</span><strong id="stat-teachers">0</strong></div>
+<div class="card stat"><span>Total Classes</span><strong id="stat-classes">0</strong></div>
+<div class="card stat"><span>Total Fees Collected</span><strong id="stat-fees">GH₵ 0.00</strong></div></div>
+<section class="card"><h2>Recent Students</h2><div class="table-wrap"><table class="table"><thead><tr><th>Admission Number</th><th>Student Name</th><th>Class</th><th>Gender</th><th>Status</th></tr></thead><tbody id="recent-body"></tbody></table></div>
+<p id="recent-empty" class="empty">No students registered yet. Use "Register New Student" to add the first one.</p></section>
+<section class="card"><h2>Quick Actions</h2><div class="quick"><a class="btn" href="pages/students.html">Register New Student</a><a class="btn" href="pages/teachers.html">Add Teacher</a><a class="btn" href="pages/classes.html">Manage Classes</a><a class="btn" href="pages/fees.html">Record School Fees</a><a class="btn" href="pages/exams.html">Record Exam Scores</a></div></section>
+</main>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script><script src="js/firebase-config.js"></script><script src="js/dataService.js"></script><script src="js/ui.js"></script><script src="js/app.js"></script></body></html>
