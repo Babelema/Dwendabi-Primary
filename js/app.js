@@ -2,7 +2,7 @@
 // Real security is enforced by Firebase Auth + Firestore security rules (see FIREBASE-SETUP.md), not by this front-end code.
 window.SMS = window.SMS || {};
 SMS.app = (function () {
-  const cfg = { schoolName: 'Green Hills Basic School' }; // change school name here
+  const cfg = { schoolName: 'Dwendabi Basic School' }; // change school name here
   const root = document.body.dataset.root || '', page = document.body.dataset.page;
   const fc = SMS.firebaseConfig || {}, configured = !!(window.firebase && fc.apiKey && !/^PASTE/.test(fc.apiKey));
   if (configured) {
