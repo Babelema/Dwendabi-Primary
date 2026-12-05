@@ -1,0 +1,10 @@
+/* Exams page + printable report card */
+.photo-row{display:flex;gap:14px;align-items:center;margin:12px 0}
+#photo-prev{width:90px;height:90px;object-fit:cover;border-radius:8px;border:1px solid var(--bd)}
+label.plain{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:.9rem}
+.score-input{width:72px}.bad{border-color:#c0392b}
+.report{font-size:.9rem}.report h4{margin:0;text-align:center;font-size:1.1rem;color:var(--gd)}
+.report .rhead{display:flex;gap:14px;align-items:center;margin:10px 0}.report .rhead img{width:90px;height:90px;object-fit:cover;border:1px solid var(--bd);border-radius:6px}
+.report .nophoto{width:90px;height:90px;border:1px dashed var(--bd);display:grid;place-items:center;color:var(--mu);font-size:.75rem;text-align:center}
+.report .sign{display:flex;justify-content:space-between;margin-top:28px;color:var(--mu)}
+@media print{.report,.report *{-webkit-print-color-adjust:exact;print-color-adjust:exact}.modal{box-shadow:none;max-width:none!important;padding:0}}
