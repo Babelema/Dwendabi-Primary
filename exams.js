@@ -4,7 +4,7 @@
   const SUBJECTS = ['English Language', 'Mathematics', 'Integrated Science', 'Social Studies', 'Religious and Moral Education', 'Computing', 'Creative Arts', 'Ghanaian Language', 'French'];
   const TERMS = ['Term 1', 'Term 2', 'Term 3'], CA_EACH = 10, EXAM_MAX = 100; // 3 CA tests x 10 = 30% ; exam marked out of 100 and scaled to 70%
   // Grading scale (1 = best, 9 = lowest). Edit here to match your school's policy.
-  const GRADES = [[80, '1', 'Highest'], [70, '2', 'Higher'], [60, '3', 'High'], [55, '4', 'High Average'], [50, '5', 'Average'], [45, '6', 'Low Average'], [40, '7', 'Low'], [35, '8', 'Lower'], [0, '9', 'Lowest']];
+  const GRADES = [[80, '1', 'Excellent'], [70, '2', 'Very Good'], [60, '3', 'Good'], [55, '4', 'Credit'], [50, '5', 'Low Credit'], [45, '6', 'Pass'], [40, '7', 'Pass'], [35, '8', 'Fail'], [0, '9', 'Fail']];
   const grade = t => GRADES.find(g => t >= g[0]);
   const stu = id => D.list('students').find(s => s.id === id);
   const ord = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 - 20) % 10] || ['th', 'st', 'nd', 'rd'][n % 100] || 'th');
